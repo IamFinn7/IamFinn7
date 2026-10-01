@@ -1,15 +1,48 @@
-# Hi, I’m Finn 👋
+# Hi, I'm Finn 👋
 
-☕ Salted coffee in one hand, keyboard in the other.
-Just vibin’ through bugs and building my way to Fullstack Dev.
+Full-stack Developer focused on building practical, maintainable web applications.
 
-### My projects 👨‍💻
+I enjoy turning ideas into real products — from designing APIs and backend logic to building clean, responsive user interfaces.
 
-- **[InkWake](https://github.com/Mfour04/INW_FinalProject)**: A platform for reading and publishing novels with features like comments, analytics, payments, and more. Built with **ASP.NET Core**, **MongoDB**, and **ReactJS**.
+Currently working mostly with **TypeScript, React, Next.js, NestJS, and .NET**.
 
+## 🚀 Featured Projects
 
-### My skills 🧑‍💻
+### [LifeAdmin](https://github.com/IamFinn7/Life_Admin)
+A personal life-management platform for organizing important items, documents, reminders, maintenance history, and document-grounded AI assistance.
 
-- **Languages:** <img src="https://img.icons8.com/color/20/null/java-coffee-cup-logo.png"/> Java, <img src="https://img.icons8.com/color/20/null/c-sharp-logo.png"/> C#
-- **Databases:** <img src="https://img.icons8.com/color/20/null/microsoft-sql-server.png"/> SQL Server, <img src="https://img.icons8.com/color/20/null/mysql.png"/> MySQL
-- **Others:** <img src="https://img.icons8.com/color/20/null/git.png"/> Git, <img src="https://img.icons8.com/color/20/null/github.png"/> Github, <img src="https://img.icons8.com/color/20/null/visual-studio-code-2019.png"/> VSCode, <img src="https://img.icons8.com/color/20/null/visual-studio.png"/> Visual Studio, <img src="https://img.icons8.com/color/20/null/intellij-idea.png"/> IntelliJ
+Built with a strong focus on clean architecture, clear domain boundaries, background processing, and reliable AI workflows.
+
+### [InkWave](https://github.com/Mfour04/INW_FinalProject)
+A platform for reading and publishing novels with premium content, author earnings, community features, and user profiles.
+
+Built with **ASP.NET Core, ReactJS, and MongoDB**.
+
+## 🛠 Tech Stack
+
+**Frontend**
+
+`React` · `Next.js` · `TypeScript` · `JavaScript` · `Tailwind CSS`
+
+**Backend**
+
+`.NET / ASP.NET Core` · `NestJS` · `Node.js`
+
+**Database**
+
+`PostgreSQL` · `SQL Server` · `MongoDB` · `MySQL`
+
+**Tools**
+
+`Git` · `GitHub` · `Docker` · `Postman`
+
+## 🌱 What I'm focusing on
+
+- Building production-ready full-stack applications
+- Writing cleaner and more maintainable code
+- Backend architecture and API design
+- Exploring practical AI integration in real products
+
+---
+
+> Build things. Break things. Understand why. Build them better.
