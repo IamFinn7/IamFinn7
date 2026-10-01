@@ -1,48 +1,41 @@
 # Hi, I'm Finn 👋
 
-Full-stack Developer focused on building practical, maintainable web applications.
+☕ Probably coding with a salted coffee nearby.
 
-I enjoy turning ideas into real products — from designing APIs and backend logic to building clean, responsive user interfaces.
+I'm a Full-stack Developer who enjoys building things, trying new ideas,
+and occasionally spending way too much time fixing bugs I created myself.
 
-Currently working mostly with **TypeScript, React, Next.js, NestJS, and .NET**.
+Most of my work revolves around **React, Next.js, NestJS, and .NET**.
 
-## 🚀 Featured Projects
+## 👨‍💻 Projects
 
 ### [LifeAdmin](https://github.com/IamFinn7/Life_Admin)
-A personal life-management platform for organizing important items, documents, reminders, maintenance history, and document-grounded AI assistance.
 
-Built with a strong focus on clean architecture, clear domain boundaries, background processing, and reliable AI workflows.
+A project I'm currently building to keep track of everyday stuff like
+documents, reminders, warranties, maintenance history, and other things
+that are easy to forget.
+
+It also has some AI-related features for understanding uploaded documents
+and helping users find information from them.
 
 ### [InkWave](https://github.com/Mfour04/INW_FinalProject)
-A platform for reading and publishing novels with premium content, author earnings, community features, and user profiles.
+
+A novel reading and publishing platform where users can read stories,
+unlock premium chapters, interact with other readers, and publish their own work.
 
 Built with **ASP.NET Core, ReactJS, and MongoDB**.
 
-## 🛠 Tech Stack
+## 🧑‍💻 Things I work with
 
-**Frontend**
+`TypeScript` `JavaScript` `C#`
 
-`React` · `Next.js` · `TypeScript` · `JavaScript` · `Tailwind CSS`
+`React` `Next.js` `NestJS` `ASP.NET Core`
 
-**Backend**
+`PostgreSQL` `SQL Server` `MongoDB` `MySQL`
 
-`.NET / ASP.NET Core` · `NestJS` · `Node.js`
+`Git` `Docker` `Postman`
 
-**Database**
+## 🌱 Currently
 
-`PostgreSQL` · `SQL Server` · `MongoDB` · `MySQL`
-
-**Tools**
-
-`Git` · `GitHub` · `Docker` · `Postman`
-
-## 🌱 What I'm focusing on
-
-- Building production-ready full-stack applications
-- Writing cleaner and more maintainable code
-- Backend architecture and API design
-- Exploring practical AI integration in real products
-
----
-
-> Build things. Break things. Understand why. Build them better.
+Building **LifeAdmin**, learning new things along the way,
+and slowly getting better at turning ideas into actual products.
