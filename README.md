@@ -2,40 +2,38 @@
 
 ☕ Probably coding with a salted coffee nearby.
 
-I'm a Full-stack Developer who enjoys building things, trying new ideas,
-and occasionally spending way too much time fixing bugs I created myself.
+I'm a Full-stack Developer who enjoys building applications, exploring new technologies, and turning ideas into practical products.
 
-Most of my work revolves around **React, Next.js, NestJS, and .NET**.
+I mainly work with **React, Next.js, NestJS, and .NET**, with an interest in building clean, maintainable, and reliable applications.
 
 ## 👨‍💻 Projects
 
-### [LifeAdmin](https://github.com/IamFinn7/Life_Admin)
-
-A project I'm currently building to keep track of everyday stuff like
-documents, reminders, warranties, maintenance history, and other things
-that are easy to forget.
-
-It also has some AI-related features for understanding uploaded documents
-and helping users find information from them.
-
 ### [InkWave](https://github.com/Mfour04/INW_FinalProject)
 
-A novel reading and publishing platform where users can read stories,
-unlock premium chapters, interact with other readers, and publish their own work.
+A novel reading and publishing platform where users can discover stories, unlock premium chapters, interact with other readers, and publish their own work.
 
 Built with **ASP.NET Core, ReactJS, and MongoDB**.
 
-## 🧑‍💻 Things I work with
+## 🧑‍💻 Tech Stack
+
+**Languages**
 
 `TypeScript` `JavaScript` `C#`
 
+**Frameworks & Libraries**
+
 `React` `Next.js` `NestJS` `ASP.NET Core`
 
+**Databases**
+
 `PostgreSQL` `SQL Server` `MongoDB` `MySQL`
+
+**Tools**
 
 `Git` `Docker` `Postman`
 
 ## 🌱 Currently
 
-Building **LifeAdmin**, learning new things along the way,
-and slowly getting better at turning ideas into actual products.
+Exploring new technologies, improving my full-stack development skills, and building projects that solve real-world problems.
+
+Always learning, always building.
